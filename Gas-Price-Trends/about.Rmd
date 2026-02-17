@@ -1,0 +1,24 @@
+## Author
+- **Name**: Anthony Delgado  
+- **Email**: ad84@illinois.edu
+
+## Purpose
+This Shiny application allows users to explore weekly U.S. gasoline and diesel fuel prices. Users can compare price trends over time, examine differences between fuel types and grades. There is also a tab for the summarized tabular data of the graph to see the statistic values of the price trends. I hope people can use this to just have fun and check price trends over anytime period they went.
+
+## Data
+The data set used in this application is `weekly_gas_prices.csv`, containing weekly fuel price reports in the U.S. gathered by the U.S. Energy Information Administration (EIA).
+
+Variables include:
+- **date**: The exact date a week ends, which is used for the weekly reported fuel price 
+- **fuel**: Fuel types which can be gasoline or diesel
+- **grade**: Fuel grade which is different depending on the fuel type: 
+             For Gasoline: regular, mid-grade, premium, or all.
+             For Diesel: ultra_low_sulfur, low_sulfur, or all.
+- **formulation**: The formulation of the gasoline which can be all, conventional, or reformulated.
+- **price**: The average U.S. retail price per gallon in USD
+
+The data set is sourced from U.S. fuel price reports.
+
+## References
+- [U.S. Energy Information Administration (EIA): Weekly Retail Gasoline & Diesel Prices](https://www.eia.gov/petroleum/gasdiesel/)
+- [TidyTuesday: Weekly US Gas Prices](https://github.com/rfordatascience/tidytuesday/blob/main/data/2025/2025-07-01/readme.md)
